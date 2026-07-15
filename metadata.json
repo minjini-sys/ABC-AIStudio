@@ -1,0 +1,6 @@
+{
+  "name": "Bestseller Intelligence Studio",
+  "description": "대한민국 베스트셀러 도서에 대한 종합 대시보드 분석 및 AI 실시간 RAG 도서 추천 비서 챗봇",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
